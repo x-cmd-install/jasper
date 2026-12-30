@@ -11,3 +11,73 @@ Jasper - A flexible and powerful issue reader for GitHub
 ```sh
 x install jasper
 ```
+
+## Code insight
+
+Total: **30,447** lines of code across **214** files in the top 5 languages.
+
+| Language | Code | Comments | Blanks | Files |
+|----------|-----:|---------:|-------:|------:|
+| Tsx | 11,602 | 242 | 1,594 | 78 |
+| Json | 10,896 | 0 | 0 | 5 |
+| TypeScript | 7,656 | 702 | 1,265 | 125 |
+| Css | 165 | 8 | 26 | 1 |
+| Sh | 74 | 56 | 25 | 5 |
+
+## OpenSSF Scorecard
+
+Overall score: **1.6 / 10**
+
+Lowest-scoring checks:
+
+- **Dangerous-Workflow** (-1/10) — no workflows found
+- **Code-Review** (0/10) — Found 0/15 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
+
+## Source
+
+- **Upstream**: <https://github.com/jasperapp/jasper>
+- **Homepage**: <https://jasperapp.io>
+- **License**: MIT
+
+## Release
+
+- **Latest**: `v2.0.0` (2025-09-03)
+- **Last commit**: 2025-09-02
+- **Assets in release**: 1
+
+## Popularity
+
+- **Stars**: 1,327 · **Forks**: 86 · **Open issues**: 131 · **Contributors**: 16
+
+## Totals (cumulative)
+
+- **Releases**: 52 · **Merged PRs**: 124 · **Open PRs**: 13 · **Closed issues**: 64 · **Open issues**: 67 · **Commits**: 1427
+
+## Recent activity
+
+| Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
+|---|---|---:|---:|---:|---:|---:|---:|
+| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-04 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last720d | 2025-01-09 | 2 | 7 | 1 | 0 | 3 | 36 |
+
+## Release assets
+
+| Asset | Size | Target |
+|-------|-----:|--------|
+| [jasper_v2.0.0_mac_arm64.zip](https://github.com/jasperapp/jasper/releases/download/v2.0.0/jasper_v2.0.0_mac_arm64.zip) | 122.6 MiB | `other` |
+
+## Improve this data
+
+Install metadata for jasper lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `jasper` is missing, out of date, or installs incorrectly, please open an issue or PR there:
+
+- **Open an issue**: <https://github.com/x-cmd/install/issues/new>
+- **Edit the package entry**: <https://github.com/x-cmd/install/edit/main/jasper.yml> (or whichever path the index uses)
+
+The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
+
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:48:58Z._

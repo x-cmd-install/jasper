@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 128517400,
       "digest": "sha256:8abec3cc20eec28f55df7d886927d325dfd1f1bb4479e73c9f36ac11edeace32",
-      "download_count": 4613,
+      "download_count": 4623,
       "created_at": "2025-09-03T08:09:29Z",
       "updated_at": "2025-09-03T08:09:43Z",
       "browser_download_url": "https://github.com/jasperapp/jasper/releases/download/v2.0.0/jasper_v2.0.0_mac_arm64.zip"
